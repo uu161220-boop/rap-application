@@ -1,0 +1,271 @@
+:root {
+  --adminlte-bg: #f4f6f9;
+  --adminlte-sidebar: #343a40;
+  --adminlte-sidebar-alt: #2f3545;
+  --adminlte-card: #ffffff;
+  --adminlte-primary: #007bff;
+  --adminlte-primary-dark: #0069d9;
+  --adminlte-success: #28a745;
+  --adminlte-warning: #ffc107;
+  --adminlte-text: #1f2937;
+  --adminlte-muted: #6b7280;
+}
+
+body.adminlte-body {
+  margin: 0;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: var(--adminlte-bg);
+  color: var(--adminlte-text);
+}
+
+.adminlte-wrapper {
+  min-height: 100vh;
+}
+
+.adminlte-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  background: #1f2937;
+  color: white;
+}
+
+.adminlte-header-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.adminlte-breadcrumbs {
+  display: inline-flex;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.adminlte-breadcrumbs a {
+  color: #f8fafc;
+  text-decoration: none;
+}
+
+.adminlte-main {
+  padding: 2rem;
+}
+
+.adminlte-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.adminlte-gap-4 {
+  gap: 1rem;
+}
+
+.adminlte-card {
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+
+.adminlte-card-white {
+  background: white;
+  color: var(--adminlte-text);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.adminlte-card-primary {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.adminlte-card-success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.adminlte-card-warning {
+  background: linear-gradient(135deg, #facc15, #eab308);
+}
+
+.adminlte-card-label {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+.adminlte-card h2 {
+  font-size: 2.1rem;
+  margin: 0;
+}
+
+.adminlte-table-section {
+  margin-top: 1.5rem;
+}
+
+.adminlte-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.adminlte-card-header h3 {
+  margin: 0;
+}
+
+.adminlte-card-body {
+  overflow-x: auto;
+}
+
+.adminlte-table-wrapper {
+  margin-top: 1rem;
+}
+
+.adminlte-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.adminlte-table th,
+.adminlte-table td {
+  padding: 1rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.adminlte-table th {
+  color: #475569;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.adminlte-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.adminlte-dashboard-intro {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.adminlte-dashboard-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adminlte-dashboard-lead {
+  color: var(--adminlte-muted);
+  max-width: 55ch;
+}
+
+.adminlte-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding: 0.8rem 1.5rem;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.adminlte-btn-danger {
+  background: #dc2626;
+}
+
+.adminlte-box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.adminlte-box {
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  min-height: 140px;
+  color: white;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.adminlte-box-blue {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.adminlte-box-green {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.adminlte-box-yellow {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.adminlte-box-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.adminlte-box-label {
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.adminlte-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.adminlte-section-alt {
+  background: #eef2ff;
+}
+
+.adminlte-app-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.adminlte-app-card {
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  background: white;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.adminlte-app-card-title {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.adminlte-app-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.adminlte-app-card li {
+  margin-bottom: 0.5rem;
+}
+
+.adminlte-app-card a {
+  color: var(--adminlte-primary);
+  text-decoration: none;
+}
+
+.adminlte-dashboard-head a:hover,
+.adminlte-app-card a:hover {
+  text-decoration: underline;
+}

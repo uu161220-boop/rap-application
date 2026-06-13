@@ -1,0 +1,6 @@
+{% extends "admin/base.html" %} {% load static %} {% block title %}RAP Admin{%
+endblock %} {% block extrahead %} {{ block.super }}
+<link rel="stylesheet" href="{% static 'adminlte/adminlte.css' %}" />
+{% endblock %} {% block branding %}
+<h1 id="site-name"><a href="{% url 'admin:index' %}">RAP AdminLTE</a></h1>
+{% endblock %}

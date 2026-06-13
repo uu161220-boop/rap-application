@@ -1,0 +1,56 @@
+{% extends "admin/base_site.html" %} {% load i18n %} {% block content %}
+<div class="adminlte-dashboard-intro">
+  <div class="adminlte-dashboard-head">
+    <div>
+      <h1>Welcome to RAP AdminLTE</h1>
+      <p class="adminlte-dashboard-lead">
+        Kelola anggaran dan ringkasan proyek dengan tampilan modern.
+      </p>
+    </div>
+    <a href="{% url 'admin:logout' %}" class="adminlte-btn adminlte-btn-danger"
+      >Logout</a
+    >
+  </div>
+
+  <div class="adminlte-box-grid">
+    <div class="adminlte-box adminlte-box-blue">
+      <div class="adminlte-box-value">{{ app_list|length }}</div>
+      <div class="adminlte-box-label">Aplikasi Admin</div>
+    </div>
+    <div class="adminlte-box adminlte-box-green">
+      <div class="adminlte-box-value">{{ site_title }}</div>
+      <div class="adminlte-box-label">Platform</div>
+    </div>
+    <div class="adminlte-box adminlte-box-yellow">
+      <div class="adminlte-box-value">{{ user.username }}</div>
+      <div class="adminlte-box-label">Pengguna Aktif</div>
+    </div>
+  </div>
+
+  <div class="adminlte-section">
+    <h2>Menu Admin</h2>
+    <div class="adminlte-app-list">
+      {% for app in app_list %}
+      <div class="adminlte-app-card">
+        <div class="adminlte-app-card-title">{{ app.name }}</div>
+        <ul>
+          {% for model in app.models %}
+          <li><a href="{{ model.admin_url }}">{{ model.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="adminlte-section adminlte-section-alt">
+  <h2>Dashboard Kustom</h2>
+  <p>
+    Gunakan
+    <a href="{% url 'admin_dashboard' %}">Admin Dashboard Kustom</a> untuk
+    laporan ringkas anggaran.
+  </p>
+</div>
+
+{{ block.super }} {% endblock %}

@@ -1,0 +1,77 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAP AdminLTE Dashboard</title>
+    <link rel="stylesheet" href="{% static 'adminlte/adminlte.css' %}" />
+  </head>
+  <body class="adminlte-body">
+    <div class="adminlte-wrapper">
+      <header class="adminlte-header adminlte-header-dark">
+        <div class="adminlte-header-brand">RAP AdminLTE</div>
+        <nav class="adminlte-breadcrumbs">
+          <a href="{% url 'admin:index' %}">Admin</a>
+          <span>/</span>
+          <span>Dashboard</span>
+        </nav>
+      </header>
+
+      <main class="adminlte-main">
+        <section class="adminlte-row adminlte-gap-4">
+          <article class="adminlte-card adminlte-card-primary">
+            <p class="adminlte-card-label">Total Anggaran</p>
+            <h2>Rp {{ total_budget|floatformat:2 }}</h2>
+          </article>
+          <article class="adminlte-card adminlte-card-success">
+            <p class="adminlte-card-label">Total Item</p>
+            <h2>{{ total_items }}</h2>
+          </article>
+          <article class="adminlte-card adminlte-card-warning">
+            <p class="adminlte-card-label">Kategori Berbeda</p>
+            <h2>{{ categories }}</h2>
+          </article>
+        </section>
+
+        <section class="adminlte-table-section">
+          <div class="adminlte-card adminlte-card-white">
+            <div class="adminlte-card-header">
+              <h3>Anggaran Terbaru</h3>
+            </div>
+            <div class="adminlte-card-body">
+              <div class="adminlte-table-wrapper">
+                <table class="adminlte-table">
+                  <thead>
+                    <tr>
+                      <th>Nama Proyek</th>
+                      <th>Kategori</th>
+                      <th>Volume</th>
+                      <th>Harga Satuan</th>
+                      <th>Total Harga</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for budget in budgets %}
+                    <tr>
+                      <td>{{ budget.nama_proyek }}</td>
+                      <td>{{ budget.kategori }}</td>
+                      <td>{{ budget.volume }}</td>
+                      <td>Rp {{ budget.harga_satuan|floatformat:2 }}</td>
+                      <td>Rp {{ budget.total_harga|floatformat:2 }}</td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                      <td colspan="5">Belum ada data anggaran.</td>
+                    </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
